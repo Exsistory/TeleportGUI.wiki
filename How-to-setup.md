@@ -1,5 +1,4 @@
-## Thanks for using TeleportGUI!
-
+## TeleportGUI Guide
 This will be a short guide explaining how to setup the plugin!
 
 Upon loading up in rare cases you get an error please check this option in your config:
