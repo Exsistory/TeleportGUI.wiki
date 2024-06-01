@@ -9,4 +9,4 @@ If you cant find something or maybe you find something that's missed please join
 ### **Table of contents**
 * [HOW TO SETUP](https://github.com/Exsistory/TeleportGUI/wiki/How-to-setup)
 * [COMMANDS](https://github.com/Exsistory/TeleportGUI/wiki/Commands)
-* Placeholders
+* [PLACEHOLDERS](https://github.com/Exsistory/TeleportGUI/wiki/Placeholders)
