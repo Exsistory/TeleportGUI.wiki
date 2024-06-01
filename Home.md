@@ -8,5 +8,5 @@ If you cant find something or maybe you find something that's missed please join
 
 ### **Table of contents**
 * How to setup
-* Commands
+* [COMMANDS](https://github.com/Exsistory/TeleportGUI/wiki/Commands)
 * Placeholders
