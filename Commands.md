@@ -15,7 +15,7 @@ And the admin commands:
 Admin Commands | Description
 -- | --
 /tg reload | Reload Config
-/teleportgui Reload Config
+/teleportgui | Reload Config
 
 <div class="markdown-heading" style="box-sizing: border-box; position: relative;"></h3><br class="Apple-interchange-newline">
 
